@@ -1,0 +1,11 @@
+=== Rules (about 200 fraud/day, 300 reviews/day) ===
+rule  flagged  fraud  precision  recall    fraud found with 300 reviews
+A        1500    150        10%     75%                              30
+B         250     90        36%     45%                              90
+
+=== New signal: device already used by another customer ===
+#8  Thao  device A8:20:66:58:8D:41 was used before by Lan
+#17 Lan   device A8:20:66:58:8D:41 was used before by Thao
+#18 Lan   device A8:20:66:58:8D:41 was used before by Thao
+#19 Lan   device A8:20:66:58:8D:41 was used before by Thao
+#20 Lan   device A8:20:66:58:8D:41 was used before by Thao
